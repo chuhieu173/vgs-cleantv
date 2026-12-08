@@ -1,9 +1,10 @@
 name: Tự động đồng bộ CleanTV + Map Voice & Phát hành OTA
 
 on:
-  schedule:
+  # Đã tắt lịch chạy tự động định kỳ
+  # schedule:
     # Chạy định kỳ mỗi 12 giờ (07:00 và 19:00 giờ Việt Nam)
-    - cron: "0 0,12 * * *"
+  #   - cron: "0 0,12 * * *"
   workflow_dispatch:
   push:
     branches:
